@@ -1,6 +1,6 @@
 # Kubernetes workshop with Fairwinds
 
-This repository stores the various docs and code Fairwinds uses to do onsite trainings. To accomodate different audinces, there are a few different tracks:
+This repository stores the various docs and code Fairwinds uses to do onsite trainings. To accommodate different audiences, there are a few different tracks:
 
 * [Assembly Required Workshop Walkthrough](assembly_required/README.md)
   * Follow along the README.md to create, edit and upload your own yaml kubernetes manifests
